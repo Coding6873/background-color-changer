@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Color Changer</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #E8F0FE;
+            color: #263238;
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            transition: background-color 0.5s ease;
+        }
+
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        button {
+            background-color: #2563EB;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            margin-top: 20px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1D4ED8;
+        }
+
+        button:focus-visible {
+            outline: 3px solid #93C5FD;
+            outline-offset: 4px;
+        }
+
+        .status {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+        <h1>Background Color Changer</h1>
+
+        <p>Click the button to change the background color.</p>
+
+        <button id="changeColorButton" type="button">
+            Change Background Color
+        </button>
+
+        <p class="status" id="colorStatus" aria-live="polite">
+            Current background: #E8F0FE
+        </p>
+    </main>
+
+    <script>
+        const colors = [
+            "#D1FAE5",
+            "#FCE7F3",
+            "#FEF3C7",
+            "#DBEAFE",
+            "#EDE9FE",
+            "#FFEDD5",
+            "#CFFAFE",
+            "#FEE2E2",
+            "#E0E7FF"
+        ];
+
+        let currentColor = "#E8F0FE";
+
+        const changeColorButton =
+            document.getElementById("changeColorButton");
+
+        const colorStatus =
+            document.getElementById("colorStatus");
+
+        function changeBackgroundColor() {
+            let randomColor;
+
+            do {
+                const randomIndex =
+                    Math.floor(Math.random() * colors.length);
+
+                randomColor = colors[randomIndex];
+
+            } while (randomColor === currentColor);
+
+            currentColor = randomColor;
+
+            document.body.style.backgroundColor = currentColor;
+
+            colorStatus.textContent =
+                "Current background: " + currentColor;
+        }
+
+        changeColorButton.addEventListener(
+            "click",
+            changeBackgroundColor
+        );
+    </script>
+
+</body>
+</html>
