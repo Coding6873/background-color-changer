@@ -110,6 +110,6 @@ If the project adopts a CLA in the future, contributors will be informed of the 
 
 ## 9. Code of Conduct
 
-All contributors are expected to follow the project's Code of Conduct available in `CODE_OF_CONDUCT.md`.
+All contributors are expected to follow the project's Code of Conduct available in `CODE_OF_CONDUCT.MD`.
 
 Thank you for helping improve this project!
