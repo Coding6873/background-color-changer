@@ -170,4 +170,4 @@ For more information, refer to the [LICENSE](LICENSE) file.
 
 **Project Status:** Initial development and open-source project setup.
 
-**Maintained by:** Project maintainers and contributors.
+**Maintained by:** shivram-123
