@@ -141,8 +141,8 @@ We welcome contributions from developers of all experience levels.
 
 Before contributing, please review:
 
-- [Contributing Guidelines] (CONTRIBUTING.md)
-- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Contributing Guidelines](CONTRIBUTING.MD)
+- [Code of Conduct](CODE_OF_CONDUCT.MD)
 
 You can also participate by:
 
