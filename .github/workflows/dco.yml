@@ -1,0 +1,18 @@
+name: DCO Check
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions: {}
+
+jobs:
+  dco-check:
+    name: DCO Sign-off Verification
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+    steps:
+      - name: Verify DCO sign-offs
+        uses: KineticCafe/actions-dco@v3.2.0
