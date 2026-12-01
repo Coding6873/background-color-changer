@@ -78,19 +78,19 @@ Important: Never include passwords, API keys, access tokens, private keys, crede
 
 If you accidentally expose a secret, do not simply delete it from the latest commit. Revoke or rotate the exposed credential immediately and notify the repository maintainer.
 
-6. Contributor Checklist
+6. Contributor Requirements
 
-My changes follow the project's coding conventions.
+All contributors submitting changes to this project must adhere to the following requirements:
 
-I have reviewed my changes and removed unnecessary files or debugging code.
+Coding Standards: Changes must follow the project's established coding conventions and standards.
 
-I have tested the changes and documented the results above.
+Code Quality: Contributors must review their changes and ensure that unnecessary files, temporary files, and debugging code are not included in the submission.
 
-I have updated the documentation, if required.
+Testing: Contributors must test their changes appropriately and document the testing performed in the Pull Request description.
 
-My commits include the required DCO sign-off (Signed-off-by).
+Documentation: Relevant project documentation must be updated whenever a change affects existing functionality, processes, or usage instructions.
 
-I have checked that this Pull Request contains only the intended changes.
+DCO Sign-off: Every commit submitted through a Pull Request must include the required Developer Certificate of Origin (DCO) sign-off using the Signed-off-by commit trailer.
 
 7. Submission Guidelines – Push Access and Fork Workflow
 
@@ -106,7 +106,9 @@ Push your feature branch to the original repository.
 
 Open a Pull Request with main as the base branch and your feature branch as the compare branch.
 
-Review the Pull Request to ensure that it contains only the intended changes.## Contributing Without Direct Repository Access
+Review the Pull Request to ensure that it contains only the intended changes.
+
+## Contributing Without Direct Repository Access
 
 B. External contributors generally do not have direct write access to this repository. Please follow the fork-based contribution workflow.
 
