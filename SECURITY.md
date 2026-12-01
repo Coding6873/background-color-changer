@@ -67,6 +67,7 @@ All contributors are expected to:
 - Avoid introducing unnecessary external dependencies.
 - Review code changes for potential security weaknesses.
 - Report discovered vulnerabilities through the private reporting process.
+- Contributors should regularly review their dependencies for known vulnerabilities.
 
 ### 6.1 `.gitignore` and Sensitive Files
 
